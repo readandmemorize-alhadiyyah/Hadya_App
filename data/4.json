@@ -1,0 +1,175 @@
+[ 
+    {
+        "pageid":"6",
+        "backgroudimage":"/background3.jpg",
+        "unitTitles":{
+          "Unittitle":"حُرُوفُ الْهِجَاءِ الْعَرَبِيِّةِ",
+          "unitname":"أَسْمَاءُ الحُرُوفِ",
+          "unitnumber":"الوَحْدَةُ الأُولَى"
+        },
+        "exercisenames":["PhaserSequencePlayer"],
+        "autoreader":[],
+        "exersices":[ 
+            {    
+            "type":"PhaserSequencePlayer",
+            "display":"column",
+            "gametitles":[
+              { "x":640, "y":50, "w":90, "image":"", "text":"بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ", "audio":"besm" },
+              { "x":640, "y":200, "w":1000, "image":"asmaa", "text":"", "audio":"asmaa" } 
+            ],
+             "size":{ 
+            },
+            "path":"/letters_page/",
+            "questions": [
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ا", "key": "Fا", "correctDropZone": "dz4", "scale": "4"} 
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ب", "key": "Fب", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ت", "key": "Fت", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ث", "key": "Fث", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ج", "key": "Fج", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ح", "key": "Fح", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"خ", "key": "Fخ", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"د", "key": "Fد", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ذ", "key": "Fذ", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ر", "key": "Fر", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ز", "key": "Fز", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"س", "key": "Fس", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ش", "key": "Fش", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ص", "key": "Fص", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ض", "key": "Fض", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ط", "key": "Fط", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ظ", "key": "Fظ", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ع", "key": "Fع", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"غ", "key": "Fغ", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ف", "key": "Fف", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ق", "key": "Fق", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ك", "key": "Fك", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ل", "key": "Fل", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"م", "key": "Fم", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ن", "key": "Fن", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ه", "key": "Fه", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"و", "key": "Fو", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ء", "key": "Fء", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                },
+                {
+                  "pieces": [
+                    { "x": 640, "y": 546, "w": 500,"audio":"ي", "key": "Fي", "correctDropZone": "dz4", "scale": "4"}
+                  ]
+                }
+              ]
+           } 
+        ]
+    }
+]
+
+    
