@@ -1,0 +1,341 @@
+[ 
+    {
+        "pageid":"8",
+        "backgroudimage":"/background1.jpg",
+        "unitTitles":{
+          "Unittitle":"حُرُوفُ الْهِجَاءِ الْعَرَبِيِّةِ",
+          "unitname":"أَسْمَاءُ الحُرُوفِ",
+          "unitnumber":"الوَحْدَةُ الأُولَى"
+        },
+        "exercisenames":["letterspathPhaser","PhaserLetterBoard","BaloonPhaser"],
+        "autoreader": [
+          "pagetitleaudios/6/1.mp3",
+          "pagetitleaudios/6/2.mp3",
+          "/audio/athath.mp3",
+          "/audio/enath.mp3",
+          "/audio/torath.mp3",
+          "pagetitleaudios/12/1.mp3"
+        ],
+        "exersices":[ 
+          {
+    "type": "letterspathPhaser",
+    "display": "column",
+    "canvasTrue": true,
+    "canvas": {
+        "targetImg": "/alphas/18.png"
+    },
+    "layout": {
+        "direction": "vertical",
+        "fit": "full"
+    },
+    "titles": {
+        "id": "1",
+        "titlearabic": "لَوِّنْ ثُمَّ ٱقْرَأْ وَٱكْتُبْ.",
+        "titleenglish": "Color, then read and write.",
+        "audio": "pagetitleaudios/6/1.mp3"
+    },
+    "size": {
+        "gridcol": "span 2",
+        "gridrow": "2/4"
+    },
+    "path": "/phasercoloring/",
+    "images": [
+        {
+            "key": "thaa",
+            "x": 390,
+            "y": 550,
+            "w": 1280,
+            "h": 800
+        }
+    ],
+    "imagesMeta": [],
+    "images0Extras": [],
+    "images1Extras": [],
+    "images2Extras": [],
+    "images3Extras": [],
+    "images4Extras": [],
+    "images5Extras": [],
+    "images6Extras": [],
+    "images7Extras": [],
+    "images8Extras": [],
+    "images9Extras": [],
+    "images10Extras": [],
+    "images11Extras": [],
+    "images12Extras": [],
+    "images13Extras": [],
+    "images14Extras": [],
+    "images15Extras": [],
+    "images16Extras": [],
+    "images17Extras": [],
+    "images18Extras": [],
+    "areas": [
+        {
+            "x": 720,
+            "y": 550,
+            "w": 600,
+            "h": 960,
+            "tolerance": 40,
+            "points": [
+                {
+                    "x": 911,
+                    "y": 510
+                },
+                {
+                    "x": 985,
+                    "y": 566
+                },
+                {
+                    "x": 956,
+                    "y": 645
+                },
+                {
+                    "x": 722,
+                    "y": 690
+                },
+                {
+                    "x": 614,
+                    "y": 666
+                },
+                {
+                    "x": 555,
+                    "y": 559
+                },
+                {
+                    "x": 592,
+                    "y": 456
+                }
+            ]
+        },
+        {
+            "x": 720,
+            "y": 550,
+            "w": 600,
+            "h": 960,
+            "dot": true,
+            "tolerance": 40,
+            "points": [
+                {
+                    "x": 782,
+                    "y": 399
+                },
+                {
+                    "x": 841,
+                    "y": 436
+                }
+            ]
+        },
+        {
+            "x": 720,
+            "y": 550,
+            "w": 600,
+            "h": 960,
+            "dot": true,
+            "tolerance": 40,
+            "points": [
+                {
+                    "x": 689,
+                    "y": 399
+                },
+                {
+                    "x": 750,
+                    "y": 445
+                }
+            ]
+        },
+        {
+            "x": 720,
+            "y": 550,
+            "w": 600,
+            "h": 960,
+            "dot": true,
+            "tolerance": 40,
+            "points": [
+                {
+                    "x": 718,
+                    "y": 329
+                },
+                {
+                    "x": 771,
+                    "y": 383
+                }
+            ]
+        }
+    ],
+    "audio": {
+        "key": "audio1",
+        "file": "ث"
+    }
+},
+          {    
+            "type":"PhaserLetterBoard",
+            "display":"column",
+            "layout": {
+              "direction": "vertical", 
+              "fit": "full"            
+            },
+            "board":"/frame_board.png",
+            "titles":{ 
+              "id":"2",
+              "titlearabic": "ٱقْرَأْ وَٱكْتُبِ ٱلْحَرْفَ ٱلنَّاقِصَ.",
+              "titleenglish": "Read and write the missing letters.",
+              "audio":"pagetitleaudios/6/2.mp3",
+              "fontsize":"1.1vh"
+            },
+                 "size":{
+                    "gridcol":"span 2",
+                    "gridrow":"4/5",
+                    "offsetY":"0%"
+                },
+            "path":"/phaserwords/",
+            "questions":[
+    {
+        "areas": [
+            {
+                "letter": "ث",
+                "x": 970,
+                "y": 700,
+                "w": 300,
+                "h": 200,
+                "minStroke": 70,
+                "fontsize": 200,
+                "color": "#108673",
+                "letterAud": "ث",
+                "requiredStrokes": 4,
+                "yOffset": true
+            }
+        ],
+        "frames": [
+            {
+                "key": "athath_F",
+                "x": 750,
+                "y": 550,
+                "w": 1080,
+                "h": 900
+            }
+        ],
+        "images": [
+            {
+                "key": "athath",
+                "x": 520,
+                "y": 550,
+                "w": 680,
+                "h": 600,
+                "audio": "athath",
+                "path": "/"
+            }
+        ]
+    },
+    {
+        "areas": [
+            {
+                "letter": "ث",
+                "x": 980,
+                "y": 700,
+                "w": 160,
+                "h": 200,
+                "minStroke": 70,
+                "fontsize": 200,
+                "color": "#108673",
+                "letterAud": "ث",
+                "requiredStrokes": 4,
+                "yOffset": true
+            }
+        ],
+        "frames": [
+            {
+                "key": "enath_F",
+                "x": 750,
+                "y": 550,
+                "w": 1080,
+                "h": 900
+            }
+        ],
+        "images": [
+            {
+                "key": "girl",
+                "x": 520,
+                "y": 550,
+                "w": 680,
+                "h": 600,
+                "audio": "enath",
+                "path": "/"
+            }
+        ]
+    },
+    {
+        "areas": [
+            {
+                "letter": "ث",
+                "x": 980,
+                "y": 700,
+                "w": 200,
+                "h": 200,
+                "minStroke": 70,
+                "fontsize": 200,
+                "color": "#108673",
+                "letterAud": "ث",
+                "requiredStrokes": 4,
+                "yOffset": true
+            }
+        ],
+        "frames": [
+            {
+                "key": "torath_F",
+                "x": 750,
+                "y": 550,
+                "w": 1080,
+                "h": 900
+            }
+        ],
+        "images": [
+            {
+                "key": "torath",
+                "x": 520,
+                "y": 550,
+                "w": 680,
+                "h": 600,
+                "audio": "torath",
+                "path": "/"
+            }
+        ]
+    }
+]
+
+        },
+            {
+    "type": "BaloonPhaser",
+    "display": "column",
+    "layout": {
+        "direction": "vertical",
+        "fit": "full"
+    },
+    "titles": {
+        "id": "3",
+        "titlearabic": "مَيِّزْ حَرْفَ الثَّاءِ.",
+        "titleenglish": "Identify the letter (ث)",
+        "audio": "pagetitleaudios/12/1.mp3"
+    },
+    "size": {
+        "gridcol": "span 2",
+        "gridrow": "5",
+                    "offsetY":"-17%"
+    },
+    "Baloons": [
+        {"x": 110,  "y": 730, "key": "B1",  "audio": "", "iscorrect": "false", "letter": "ت", "textOffset": "+18" },
+        {"x": 243,  "y": 480, "key": "B2",  "audio": "", "iscorrect": "false", "letter": "ب" },
+        {"x": 376,  "y": 730, "key": "B3",  "audio": "", "iscorrect": "true",  "letter": "ث" },
+        {"x": 510,  "y": 480, "key": "B4",  "audio": "", "iscorrect": "false", "letter": "ت" },
+        {"x": 643,  "y": 730, "key": "B5",  "audio": "", "iscorrect": "false", "letter": "ب" },
+        {"x": 776,  "y": 480, "key": "B6",  "audio": "", "iscorrect": "false", "letter": "ت" },
+        {"x": 910,  "y": 730, "key": "B7",  "audio": "", "iscorrect": "true",  "letter": "ث" },
+        {"x": 1043, "y": 480, "key": "B8",  "audio": "", "iscorrect": "false", "letter": "ب" },
+        {"x": 1176, "y": 730, "key": "B9",  "audio": "", "iscorrect": "false", "letter": "ت" },
+        {"x": 1310, "y": 480, "key": "B10", "audio": "", "iscorrect": "true",  "letter": "ث", "textOffset": "-18" }
+    ]
+}
+
+        ]
+    }
+]
+
+    
