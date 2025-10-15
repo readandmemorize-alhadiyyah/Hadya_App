@@ -20,9 +20,9 @@
     "display": "column",
     "titles": {
         "id": "1",
-        "titlearabic": ".مَيِّزِ المَوْقِعَ الصَّحِيحَ لِمَكَانِ النُّقَاطِ مِنَ الحَرْفِ",
-        "titleenglish": "identify the correct placement for the dots for each letter.",
-        "audio": "pagetitleaudios/14/1.mp3",
+        "titlearabic": ".اِخْتَرِ الأَجْزَاءَ الصَّحِيحَةَ الَّتِي يَتَكَوَّنُ مِنْهَا الحَرْفُ",
+        "titleenglish": "Choose the correct parts that make up the letter.",
+        "audio": "pagetitleaudios/42/1.mp3",
         "fontsize": "1.1vh"
     },
     "size": {

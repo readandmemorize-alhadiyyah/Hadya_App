@@ -252,7 +252,7 @@
     "size": {
         "gridcol": "span 2",
         "gridrow": "5",
-                    "offsetY":"-17%"
+        "offsetY":"-17%"
     },
     "Baloons": [
        {"x": 110,  "y": 730, "key": "B1",  "audio": "", "iscorrect": "true",  "letter": "ر", "textOffset": "+18" },
