@@ -141,15 +141,16 @@
     {
         "areas": [
             {
-                "letter": "أُ",
+                "letter": "أ",
                 "x": 1140,
                 "y": 703,
                 "w": 300,
-                "h": 200,
+                "h": 245,
                 "minStroke": 70,
                 "fontsize": 200,
                 "color": "#108673",
                 "letterAud": "ء",
+                "paddingY":30,
                 "requiredStrokes": 2,
                 "yOffset": true
             }
@@ -165,7 +166,7 @@
         ],
         "images": [
             {
-                "key": "ozen",
+                "key": "aozn",
                 "x": 520,
                 "y": 550,
                 "w": 680,
@@ -224,6 +225,7 @@
                 "fontsize": 200,
                 "color": "#108673",
                 "letterAud": "ء",
+                "paddingY":30,
                 "requiredStrokes": 2,
                 "yOffset": true
             }

@@ -188,7 +188,7 @@
             {
                 "letter": "و",
                 "x": 1013,
-                "y": 732,
+                "y": 752,
                 "w": 160,
                 "h": 200,
                 "minStroke": 70,
@@ -238,7 +238,7 @@
         ],
         "frames": [
             {
-                "key": "wogoh_F",
+                "key": "wogooh_F",
                 "x": 750,
                 "y": 550,
                 "w": 1080,
@@ -247,12 +247,12 @@
         ],
         "images": [
             {
-                "key": "clouds",
+                "key": "wogooh",
                 "x": 520,
                 "y": 550,
                 "w": 680,
                 "h": 600,
-                "audio": "sa7ab",
+                "audio": "wogohh",
                 "path": "/"
             }
         ]

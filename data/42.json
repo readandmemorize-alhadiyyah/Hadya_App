@@ -20,9 +20,9 @@
     "display": "column",
     "titles": {
         "id": "1",
-        "titlearabic": ".مَيِّزِ المَوْقِعَ الصَّحِيحَ لِمَكَانِ النُّقَاطِ مِنَ الحَرْفِ",
-        "titleenglish": "identify the correct placement for the dots for each letter.",
-        "audio": "pagetitleaudios/14/1.mp3",
+        "titlearabic": ".اِخْتَرِ الأَجْزَاءَ الصَّحِيحَةَ الَّتِي يَتَكَوَّنُ مِنْهَا الحَرْفُ",
+        "titleenglish": "Choose the correct parts that make up the letter.",
+        "audio": "pagetitleaudios/42/1.mp3",
         "fontsize": "1.1vh"
     },
     "size": {
@@ -33,79 +33,25 @@
     "questions": [
         {
             "options": [
-                {
-                    "key": "option1",
-                    "x": 293,
-                    "y": 500,
-                    "w": 300,
-                    "h": 300,
-                    "letter": "",
-                    "color": "red",
-                    "isCorrect": false,
-                    "frame": "pg421-1"
+                {"key": "option1","x": 293,"y": 500,"w": 300,"h": 300,"letter": "","color": "red","isCorrect": false,"frame": "pg421-1"
                 },
-                {
-                    "key": "option1",
-                    "x": 719,
-                    "y": 500,
-                    "w": 300,
-                    "h": 300,
-                    "letter": "",
-                    "color": "red",
-                    "isCorrect": true,
-                    "frame": "pg421-2"
+                {"key": "option1","x": 719,"y": 500,"w": 300,"h": 300,"letter": "","color": "red","isCorrect": true,"frame": "pg421-2"
                 }
             ],
             "images": [
-                {
-                    "key": "pg42image1",
-                    "x": 1145,
-                    "y": 500,
-                    "w": 300,
-                    "h": 300,
-                    "letter": "",
-                    "color": "red",
-                    "frame": "1-1",
-                    "scale": 0.26
+                {"key": "pg42image1","x": 1145,"y": 500,"w": 300,"h": 300,"letter": "","color": "red","frame": "1-1","scale": 0.26
                 }
             ]
         },
         {
             "options": [
-                {
-                    "key": "option1",
-                    "x": 293,
-                    "y": 500,
-                    "w": 300,
-                    "h": 300,
-                    "letter": "",
-                    "color": "red",
-                    "isCorrect": true,
-                    "frame": "pg422-1"
+                {"key": "option1","x": 293,"y": 500,"w": 300,"h": 300,"letter": "","color": "red","isCorrect": true,"frame": "pg422-1"
                 },
-                {
-                    "key": "option1",
-                    "x": 719,
-                    "y": 500,
-                    "w": 300,
-                    "h": 300,
-                    "letter": "",
-                    "color": "red",
-                    "isCorrect": false,
-                    "frame": "pg422-2"
+                {"key": "option1","x": 719,"y": 500,"w": 300,"h": 300,"letter": "","color": "red","isCorrect": false,"frame": "pg422-2"
                 }
             ],
             "images": [
-                {
-                    "key": "pg42image2",
-                    "x": 1145,
-                    "y": 500,
-                    "w": 300,
-                    "h": 300,
-                    "letter": "",
-                    "color": "red",
-                    "frame": "1-1",
-                    "scale": 0.26
+                {"key": "pg42image2","x": 1145,"y": 500,"w": 300,"h": 300,"letter": "","color": "red","frame": "1-1","scale": 0.26
                 }
             ]
         }

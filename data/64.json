@@ -239,12 +239,12 @@
         ],
         "images": [
             {
-                "key": "thmrat",
+                "key": "foods",
                 "x": 520,
                 "y": 550,
                 "w": 680,
                 "h": 600,
-                "audio": "thamarat",
+                "audio": "ta3am",
                 "path": "/"
             }
         ]

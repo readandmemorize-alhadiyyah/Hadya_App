@@ -33,48 +33,12 @@
     "questions": [
         {
             "start": [
-                {
-                    "x": 390,
-                    "y": 360,
-                    "key": "pg32Start1",
-                    "target": "1",
-                    "scale": 0.3,
-                    "text": "",
-                    "color": "#DD485C"
-                },
-                {
-                    "x": 1090,
-                    "y": 360,
-                    "key": "pg32Start2",
-                    "target": "2",
-                    "scale": 0.3,
-                    "text": "",
-                    "color": "#DD485C"
-                }
+                {"x": 390,"y": 360,"key": "pg32Start1","target": "1","scale": 0.3,"text": "","color": "#DD485C" },
+                {"x": 1090,"y": 360,"key": "pg32Start2","target": "2","scale": 0.3,"text": "","color": "#DD485C" }
             ],
             "target": [
-                {
-                    "x": 1090,
-                    "y": 830,
-                    "key": "pg32Target1",
-                    "id": "2",
-                    "scale": 0.3,
-                    "snapX": 629,
-                    "snapY": 524,
-                    "text": "",
-                    "color": "white"
-                },
-                {
-                    "x": 390,
-                    "y": 830,
-                    "key": "pg32Target2",
-                    "id": "1",
-                    "scale": 0.3,
-                    "snapX": 629,
-                    "snapY": 524,
-                    "text": "",
-                    "color": "white"
-                }
+                {"x": 1090,"y": 830,"key": "pg32Target1","id": "2","scale": 0.3,"snapX": 629,"snapY": 524,"text": "","color": "white" },
+                {"x": 390,"y": 830,"key": "pg32Target2","id": "1","scale": 0.3,"snapX": 629,"snapY": 524,"text": "","color": "white" }
             ],
             "frames": []
         }

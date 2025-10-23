@@ -199,15 +199,16 @@
             {
                 "letter": "ي",
                 "x": 980,
-                "y": 718,
+                "y": 738,
                 "w": 300,
-                "h": 200,
+                "h": 250,
                 "minStroke": 70,
+                "paddingY":30,
                 "fontsize": 200,
                 "color": "#108673",
                 "letterAud": "ي",
                 "requiredStrokes": 3,
-                "yOffset": true
+                "yOffset": false
             }
         ],
         "frames": [
@@ -236,10 +237,11 @@
             {
                 "letter": "ي",
                 "x": 920,
-                "y": 718,
+                "y": 738,
                 "w": 160,
-                "h": 200,
+                "h": 250,
                 "minStroke": 70,
+                "paddingY":30,
                 "fontsize": 200,
                 "color": "#108673",
                 "letterAud": "ي",
@@ -275,7 +277,8 @@
                 "x": 960,
                 "y": 718,
                 "w": 200,
-                "h": 200,
+                "paddingY":30,
+                "h": 250,
                 "minStroke": 70,
                 "fontsize": 200,
                 "color": "#108673",

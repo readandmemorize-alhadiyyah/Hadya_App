@@ -133,7 +133,7 @@
                 "minStroke": 70,
                 "fontsize": 200,
                 "color": "#108673",
-                "letterAud": "ذ",
+                "letterAud": "ر",
                 "requiredStrokes": 1,
                 "yOffset": true
             }
@@ -154,7 +154,7 @@
                 "y": 550,
                 "w": 680,
                 "h": 600,
-                "audio": "roman",
+                "audio": "roman-2",
                 "path": "/"
             }
         ]
@@ -170,7 +170,7 @@
                 "minStroke": 70,
                 "fontsize": 200,
                 "color": "#108673",
-                "letterAud": "ذ",
+                "letterAud": "ر",
                 "requiredStrokes": 1,
                 "yOffset": true
             }
@@ -186,12 +186,12 @@
         ],
         "images": [
             {
-                "key": "door",
+                "key": "zar3",
                 "x": 520,
                 "y": 550,
                 "w": 680,
                 "h": 600,
-                "audio": "door",
+                "audio": "zar3",
                 "path": "/"
             }
         ]
@@ -207,7 +207,7 @@
                 "minStroke": 70,
                 "fontsize": 200,
                 "color": "#108673",
-                "letterAud": "ذ",
+                "letterAud": "ر",
                 "requiredStrokes": 1,
                 "yOffset": true
             }
@@ -252,7 +252,7 @@
     "size": {
         "gridcol": "span 2",
         "gridrow": "5",
-                    "offsetY":"-17%"
+        "offsetY":"-17%"
     },
     "Baloons": [
        {"x": 110,  "y": 730, "key": "B1",  "audio": "", "iscorrect": "true",  "letter": "ر", "textOffset": "+18" },
