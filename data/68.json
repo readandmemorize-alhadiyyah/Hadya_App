@@ -1,0 +1,313 @@
+[
+    {
+        "pageid": "21",
+        "backgroudimage": "/background1.jpg",
+        "unitTitles":{
+          "Unittitle":"حُرُوفُ الْهِجَاءِ الْعَرَبِيِّةِ",
+          "unitname":"أَسْمَاءُ الحُرُوفِ",
+          "unitnumber":"الوَحْدَةُ الأُولَى"
+        },
+        "exercisenames": [
+          "letterspathPhaser",
+          "PhaserLetterBoard",
+          "BaloonPhaser"
+        ],
+        "autoreader": [ 
+          "pagetitleaudios/6/1.mp3",
+          "pagetitleaudios/6/2.mp3",
+          "/audio/haram.mp3",
+          "/audio/fah.mp3",
+          "/audio/wogohh.mp3",
+          "pagetitleaudios/68/1.mp3"
+        ],
+        "exersices": [
+          {
+    "type": "letterspathPhaser",
+    "display": "column",
+    "canvasTrue": true,
+    "canvas": {
+        "targetImg": "/alphas/18.png"
+    },
+    "layout": {
+        "direction": "vertical",
+        "fit": "full"
+    },
+    "titles": {
+        "id": "1",
+        "titlearabic": "لَوِّنْ ثُمَّ ٱقْرَأْ وَٱكْتُبْ.",
+        "titleenglish": "Color, then read and write.",
+        "audio": "pagetitleaudios/6/1.mp3"
+    },
+    "size": {
+        "gridcol": "span 2",
+        "gridrow": "2/4"
+    },
+    "path": "/phasercoloring/",
+    "images": [
+        {
+            "key": "haa",
+            "x": 390,
+            "y": 550,
+            "w": 1280,
+            "h": 900
+        }
+    ],
+    "imagesMeta": [],
+    "images0Extras": [],
+    "images1Extras": [],
+    "images2Extras": [],
+    "images3Extras": [],
+    "images4Extras": [],
+    "images5Extras": [],
+    "images6Extras": [],
+    "images7Extras": [],
+    "images8Extras": [],
+    "images9Extras": [],
+    "images10Extras": [],
+    "images11Extras": [],
+    "images12Extras": [],
+    "images13Extras": [],
+    "images14Extras": [],
+    "images15Extras": [],
+    "images16Extras": [],
+    "images17Extras": [],
+    "images18Extras": [],
+    "areas": [
+        {
+            "x": 710,
+            "y": 470,
+            "w": 500,
+            "h": 960,
+            "tolerance": 33,
+            "points": [
+                {
+                    "x": 696,
+                    "y": 347
+                },
+                {
+                    "x": 774,
+                    "y": 467
+                },
+                {
+                    "x": 932,
+                    "y": 559
+                },
+                {
+                    "x": 932,
+                    "y": 674
+                },
+                {
+                    "x": 633,
+                    "y": 592
+                },
+                {
+                    "x": 717,
+                    "y": 375
+                }
+            ]
+        },
+        {
+            "x": 710,
+            "y": 470,
+            "w": 500,
+            "h": 960,
+            "tolerance": 33,
+            "points": [
+                {
+                    "x": 697,
+                    "y": 342
+                },
+                {
+                    "x": 781,
+                    "y": 533
+                },
+                {
+                    "x": 677,
+                    "y": 657
+                },
+                {
+                    "x": 600,
+                    "y": 703
+                },
+                {
+                    "x": 475,
+                    "y": 717
+                }
+            ]
+        }
+    ],
+    "audio": {
+        "key": "audio1",
+        "file": "ه"
+    }
+},
+          {    
+            "type":"PhaserLetterBoard",
+            "display":"column",
+            "layout": {
+              "direction": "vertical", 
+              "fit": "full"            
+            },
+            "board":"/frame_board.png",
+            "titles":{ 
+              "id":"2",
+              "titlearabic": "ٱقْرَأْ وَٱكْتُبِ ٱلْحَرْفَ ٱلنَّاقِصَ.",
+              "titleenglish": "Read and write the missing letters.",
+              "audio":"pagetitleaudios/6/2.mp3",
+              "fontsize":"1.1vh"
+            },
+                 "size":{
+                    "gridcol":"span 2",
+                    "gridrow":"4/5",
+                    "offsetY":"0%"
+                },
+            "path":"/phaserwords/",
+            "questions":[
+    {
+        "areas": [
+            {
+                "letter": "هـ",
+                "x": 1130,
+                "y": 713,
+                "w": 300,
+                "h": 200,
+                "minStroke": 70,
+                "fontsize": 200,
+                "color": "#108673",
+                "letterAud": "ه",
+                "requiredStrokes": 1,
+                "yOffset": true
+            }
+        ],
+        "frames": [
+            {
+                "key": "haram_F",
+                "x": 750,
+                "y": 550,
+                "w": 1080,
+                "h": 900
+            }
+        ],
+        "images": [
+            {
+                "key": "harm",
+                "x": 520,
+                "y": 550,
+                "w": 680,
+                "h": 600,
+                "audio": "haram",
+                "path": "/"
+            }
+        ]
+    },
+    {
+        "areas": [
+            {
+                "letter": "ه",
+                "x": 993,
+                "y": 706,
+                "w": 160,
+                "h": 200,
+                "minStroke": 70,
+                "fontsize": 200,
+                "color": "#108673",
+                "letterAud": "ه",
+                "requiredStrokes": 1,
+                "yOffset": true
+            }
+        ],
+        "frames": [
+            {
+                "key": "fah_F",
+                "x": 750,
+                "y": 550,
+                "w": 1080,
+                "h": 900
+            }
+        ],
+        "images": [
+            {
+                "key": "fah",
+                "x": 520,
+                "y": 550,
+                "w": 680,
+                "h": 600,
+                "audio": "fah",
+                "path": "/"
+            }
+        ]
+    },
+    {
+        "areas": [
+            {
+                "letter": "ه",
+                "x": 916,
+                "y": 711,
+                "w": 200,
+                "h": 200,
+                "minStroke": 70,
+                "fontsize": 200,
+                "color": "#108673",
+                "letterAud": "ه",
+                "requiredStrokes": 1,
+                "yOffset": true
+            }
+        ],
+        "frames": [
+            {
+                "key": "wogooh_F",
+                "x": 750,
+                "y": 550,
+                "w": 1080,
+                "h": 900
+            }
+        ],
+        "images": [
+            {
+                "key": "wogooh",
+                "x": 520,
+                "y": 550,
+                "w": 680,
+                "h": 600,
+                "audio": "wogoh",
+                "path": "/"
+            }
+        ]
+    }
+]
+        },
+          {
+    "type": "BaloonPhaser",
+    "display": "column",
+    "layout": {
+        "direction": "vertical",
+        "fit": "full"
+    },
+    "titles": {
+        "id": "3",
+        "titlearabic": "مَيِّزْ حَرْفَ الْهَاء.",
+        "titleenglish": "Identify the letter (ه)",
+        "audio": "pagetitleaudios/68/1.mp3"
+    },
+    "size": {
+        "gridcol": "span 2",
+        "gridrow": "5",
+                    "offsetY":"-17%"
+    },
+    "Baloons": [
+{"x": 110, "y": 730, "key": "B1", "audio": "", "iscorrect": "false", "letter": "ج", "textOffset": "+18"},
+{"x": 243, "y": 480, "key": "B2", "audio": "", "iscorrect": "false", "letter": "ل"},
+{"x": 376, "y": 730, "key": "B3", "audio": "", "iscorrect": "true", "letter": "ه"},
+{"x": 510, "y": 480, "key": "B4", "audio": "", "iscorrect": "false", "letter": "م"},
+{"x": 643, "y": 730, "key": "B5", "audio": "", "iscorrect": "false", "letter": "س"},
+{"x": 776, "y": 480, "key": "B6", "audio": "", "iscorrect": "false", "letter": "ن"},
+{"x": 910, "y": 730, "key": "B7", "audio": "", "iscorrect": "true", "letter": "ه"},
+{"x": 1043, "y": 480, "key": "B8", "audio": "", "iscorrect": "false", "letter": "ب"},
+{"x": 1176, "y": 730, "key": "B9", "audio": "", "iscorrect": "true", "letter": "ه"},
+{"x": 1310, "y": 480, "key": "B10", "audio": "", "iscorrect": "false", "letter": "ت", "textOffset": "-18"}
+]
+}
+
+        ]
+      }
+]
